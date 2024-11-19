@@ -9,7 +9,7 @@
 >
 > After you work on code you should **always push**!
 >
-> **Commit frequently!**
+> **Commit frequently with names that are descriptive!** (Fun fact, you can use multiple lines in a commit message and it adds an extended description.)
 
 ## Branches
 * All new code should be written in branches.
