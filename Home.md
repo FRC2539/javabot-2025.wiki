@@ -8,7 +8,7 @@ This wiki is the home to all information on tuning different parameters in the c
 
 ## Tuning guides
 
-* [Tuning the Swerve Drive](https://github.com/FRC2539/javabot-2024/wiki/Tuning-the-Swerve-Drive)
+* [Tuning the Swerve Drive (Legacy)](https://github.com/FRC2539/javabot-2024/wiki/Tuning-the-Swerve-Drive)
 * [Tuning the Cameras](https://github.com/FRC2539/javabot-2024/wiki/Tuning-the-Cameras)
 
 ## Code guides
