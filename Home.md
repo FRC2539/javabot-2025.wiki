@@ -4,6 +4,8 @@ This wiki is the home to all information on tuning different parameters in the c
 
 ## Git Usage/Project Organization
 * [Git Usage](Git-Usage)
+* [Project Organization](Project-Organization)
+
 ## Software guides
 
 * [Software Installation](Software-Installation)
