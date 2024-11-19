@@ -18,4 +18,5 @@
 ## Pull Requests
 * Any code getting merged into main should go through a pull request.
 * Any pull requests should be up to date with main before then.
+* All pull requests will be resolved via a rebase.
 * This will be enforced via GitHub rules. (This doesn't mean you should try to break it.)
