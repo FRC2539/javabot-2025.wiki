@@ -6,12 +6,12 @@ This wiki is the home to all information on tuning different parameters in the c
 * [Git Usage](Git-Usage)
 ## Software guides
 
-* [Software Installation](https://github.com/FRC2539/javabot-2025/wiki/Software-Installation)
+* [Software Installation](Software-Installation)
 
 ## Tuning guides
 
-* [Tuning the Swerve Drive (Legacy)](https://github.com/FRC2539/javabot-2025/wiki/Tuning-the-Swerve-Drive)
-* [Tuning the Cameras](https://github.com/FRC2539/javabot-2025/wiki/Tuning-the-Cameras)
+* [Tuning the Swerve Drive (Legacy)](Tuning-the-Swerve-Drive)
+* [Tuning the Cameras](Tuning-the-Cameras)
 
 ## Code guides
 * coming soon...
