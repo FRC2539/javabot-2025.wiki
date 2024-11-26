@@ -1,5 +1,6 @@
 ## General Etiquette
 * Everyone should have their own GitHub account.
+* This account will be made a contributor to any projects it needs to work on.
 * Code should be committed from that account.
 * Generally only one person should be using each computer.
 * Code should not be written on the Driver Station unless at competitions.
