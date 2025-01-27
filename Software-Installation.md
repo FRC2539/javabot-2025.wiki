@@ -1,5 +1,8 @@
 This is a guide to what software should be installed on different computers.
 
+> [!NOTE]  
+> As of 2025, most of these are included in WPILib. To get the most up to date versions, manually installing them is still the best option.
+
 ### Basic Programming Computer
 WPILib VS Code:
 
