@@ -12,7 +12,7 @@ This wiki will be the home of our procedures, all information on tuning differen
 
 ## Tuning guides
 
-* [Tuning the Swerve Drive (Legacy)](Tuning-the-Swerve-Drive)
+* [Tuning the Swerve Drive (Legacy)](Tuning-the-Swerve-Drive-(Legacy))
 * [Tuning the Cameras](Tuning-the-Cameras)
 
 ## Code guides
